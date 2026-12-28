@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ruff_cache/
+
+.env
+
+staticfiles/
+media/
+db.sqlite3
+*.log
+
+.DS_Store
+
+node_modules/
+dist/
