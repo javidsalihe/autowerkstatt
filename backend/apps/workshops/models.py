@@ -111,12 +111,13 @@ class OpeningHours(models.Model):
                 name="opening_hours_opens_before_closes",
             ),
         ]
+
     def __str__(self):
-            
-            return (
-                f"{self.workshop} – {self.get_weekday_display()} "
-                f"{self.opens_at:%H:%M}–{self.closes_at:%H:%M}"
-            )
+
+        return (
+            f"{self.workshop} – {self.get_weekday_display()} "
+            f"{self.opens_at:%H:%M}–{self.closes_at:%H:%M}"
+        )
 
 
 class Closure(models.Model):
@@ -133,8 +134,9 @@ class Closure(models.Model):
                 fields=["workshop", "date"], name="uniq_workshop_closure_date"
             )
         ]
+
     def __str__(self):
-        
+
         return (
             f"{self.workshop} – {self.get_weekday_display()} "
             f"{self.opens_at:%H:%M}–{self.closes_at:%H:%M}"
